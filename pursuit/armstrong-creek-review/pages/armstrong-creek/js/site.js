@@ -88,10 +88,10 @@
       if (!after) {
         var s = Math.max(0, Math.floor((target - Date.now()) / 1000));
         var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
-        var text = d + 'd ' + h + 'h ' + m + 'm';
+        var text = d + 'd ' + h + 'h ' + m + 'm ' + (s % 60) + 's';
         out.textContent = text;
         mirrors.forEach(function (el) { el.textContent = text; });
-        setTimeout(tick, 30000);
+        setTimeout(tick, 1000);
       }
     };
     if (!isNaN(target)) { tick(); cd.classList.add('is-on'); }
