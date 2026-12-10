@@ -414,6 +414,9 @@ html.is-after .before-only { display: none; }
 
 /* 27 Nov 2026: bonus entry rows on the extra entries page (follow, like, visit) */
 .share-card__title--sub { margin-top: 1.8rem; }
+/* the share heading carries its entries on the right, like the extra entries rows under it (Matt, 9 Dec 2026) */
+.share-card__title--pts { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.share-card__title--pts .bonus__pts { font-size: 2.2rem; padding-right: 1.1rem; }
 .bonus { display: grid; gap: .6rem; }
 .bonus__row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 1rem; min-width: 0; padding: .9rem 1.1rem; background: #fff; color: var(--black); border: 2px solid var(--black); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
 .bonus__row:hover { border-color: var(--cyan); }
@@ -430,6 +433,8 @@ html.is-after .before-only { display: none; }
 .hero--offer h1 span { display: block; }
 .hero--offer h1 span:nth-child(2) { color: var(--cyan); }
 .hero--offer .hero__sub { max-width: 38ch; }
+/* competition page: the sentence under the headline sits on two lines at desktop width (Matt, 9 Dec 2026) */
+.hero--comp .hero__sub { max-width: 50ch; text-wrap: balance; }
 .hero--offer .hero__grid { align-items: center; }
 .section--reviews .sec-head__intro { max-width: 70ch; }
 .hero__save { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.6rem; }

@@ -45,7 +45,7 @@
 
 
 
-  <section class="hero" id="hero">
+  <section class="hero hero--comp" id="hero">
     <picture class="hero__bg">
       <img src="images/photo-pads-700.webp" srcset="images/photo-pads-700.webp 700w, images/photo-pads-1200.webp 1200w" sizes="100vw" alt="A coach holds pads for a member at a Pursuit club" width="1200" height="800" fetchpriority="high">
     </picture>
@@ -56,7 +56,8 @@
         <p class="hero__sub">To celebrate Pursuit Muay Thai Armstrong Creek, opening 30th January, we are giving this away:</p>
         <div class="prize">
           <span class="prize__label">The prize</span>
-          <p class="prize__text">Two 6-month premium memberships plus a Muay Thai starter kit (gloves, shorts, singlet)</p>
+          <p class="prize__text">Two 6-month premium memberships plus a Muay Thai training pack each (gloves, shorts and singlet)</p>
+          <p class="prize__value">3380</p>
         </div>
         <dl class="comp-dates">
           <div><dt>Entries close</dt><dd>Sunday 10th January 2027</dd></div>
@@ -93,7 +94,7 @@
 
           <input type="hidden" name="referred_by">
         <div class="field--full consent">
-          <label><input type="checkbox" name="consent" value="yes" required> <span>I agree to Pursuit Operations Pty Ltd contacting me by email, SMS and phone about this offer and membership. I can unsubscribe at any time.</span></label>
+          <label><input type="checkbox" name="consent" value="yes" required checked> <span>I agree to Pursuit contacting me by email, SMS and phone about this offer. I can unsubscribe at any time.</span></label>
         </div>
         <div class="hp" aria-hidden="true">
           <label for="f-website">Website</label>
@@ -130,7 +131,7 @@
         <header class="sec-head">
           <span class="label">The club</span>
           <h2>Pursuit Muay Thai is coming to Armstrong Creek</h2>
-          <p class="sec-head__intro">Muay Thai for adults and kids, with Mini Kickers for ages 4 and up. All levels, no experience needed.</p>
+          <p class="sec-head__intro">Muay Thai for adults and kids, with Mini Muay Thai from age 4. All levels, no experience needed.</p>
         </header>
       </div>
       <div class="address-card address-card--dark">
@@ -187,12 +188,24 @@
   <section class="fineprint" id="terms">
     <div class="container">
       <h2 class="fineprint__title">Competition terms</h2>
-      <!-- TODO before this competition runs (club.json competition.terms and competition.permit_check are null):
-           1. Victorian permit and trade promotion check, written with its source (PLAN.md wave 5).
-           2. Full terms: promoter, who can enter, entry period in UTC+11:00, how extra entries are counted, draw method, date and place,
-              how the winner is told and published, prize description and value, unclaimed prize redraw, privacy.
-           Fill both fields in club.json and rebuild: this block is replaced by the terms. -->
-      <div class="todo-block" role="note"><strong>To be confirmed</strong><p>Competition terms are being finalised. This page is a draft and is not open for entries.</p></div>
+      <details class="terms-acc" id="terms-full">
+        <summary><span>Read the full terms</span><span class="terms-acc__icon" aria-hidden="true">+</span></summary>
+        <div class="terms-acc__body">
+          <p>No purchase or payment is needed to enter or win. Entering the competition means you accept these terms.</p>
+          <p><strong>Promoter.</strong> Pursuit Operations Pty Ltd, ABN 69 659 726 548, 446 Maroondah Hwy, Lilydale VIC 3140 (&quot;Pursuit&quot;, &quot;we&quot;).</p>
+          <p><strong>1. Who can enter.</strong> Entry is open to residents of Victoria aged 18 or over. Employees of Pursuit and of companies involved in running the competition, and their immediate families and households, cannot enter.</p>
+          <p><strong>2. Competition period.</strong> The competition opens at 12:00am AEDT on Monday 14th December 2026 and closes at 11:59pm AEDT on Sunday 10th January 2027. Entries received outside that period are not counted.</p>
+          <p><strong>3. How to enter.</strong> Fill in the entry form on the competition page with your name, email address and mobile number. That gives you 1 entry. One person may enter once.</p>
+          <p><strong>4. Extra entries.</strong> After entering you get a personal link. Each friend who enters the competition through your link gives you 3 extra entries. The friend must be a new entrant with their own email address and mobile number. There is no limit on the number of friends. These also give extra entries, once each: Follow us on Instagram (2 entries); Like us on Facebook (2 entries); Visit our website (1 entry). You cannot refer yourself. Entries made with false details, automated entries and entries created to collect referral entries are invalid, and we may remove them.</p>
+          <p><strong>5. The prize.</strong> One winner receives two 6-month premium memberships plus a Muay Thai training pack each (gloves, shorts and singlet), at Pursuit Muay Thai Armstrong Creek. One membership and one pack are for the winner; the others are for a friend the winner names, who must be 18 or over. Total prize value $3,380. Memberships start on or after the club&#x27;s opening day and are subject to the club&#x27;s membership terms. The prize cannot be transferred or exchanged for cash.</p>
+          <p><strong>6. The draw.</strong> The winner is drawn at random from all valid entries at 12:00pm AEDT on Monday 11th January 2027 at Pursuit&#x27;s head office. Every entry has an equal chance.</p>
+          <p><strong>7. Telling the winner.</strong> We contact the winner by email and phone within 2 business days of the draw and publish the winner&#x27;s first name, last initial and suburb on the Pursuit Muay Thai Facebook and Instagram pages. The winner has 5 days to reply. If we cannot reach the winner in that time, or the winner cannot accept the prize, we draw again from the remaining entries on the same terms. The prize is provided within 28 days of the winner accepting it.</p>
+          <p><strong>8. If something goes wrong.</strong> If the competition cannot run as planned because of a technical fault, fraud or anything outside our control, we may suspend, change or end it, as far as the law allows. We may disqualify anyone who tampers with the entry process or breaks these terms.</p>
+          <p><strong>9. Liability.</strong> Nothing in these terms limits any rights you have under the Australian Consumer Law. Subject to that, Pursuit is not liable for any loss or damage arising from the competition or the prize, including entries that are lost, late or not received because of a technical problem.</p>
+          <p><strong>10. Your details.</strong> We collect your name, email address and mobile number to run the competition, to contact the winner, and to contact you by email, SMS and phone about Pursuit Muay Thai Armstrong Creek and membership offers. You can unsubscribe at any time. Your details are handled under our Privacy Policy (https://www.pursuitmuaythai.com/privacy-policy). We keep competition records for 3 years.</p>
+          <p><strong>11. General.</strong> This competition is not sponsored, endorsed or administered by Meta, Facebook or Instagram. These terms are governed by the laws of Victoria.</p>
+        </div>
+      </details>
       <p>Pursuit Operations Pty Ltd. <a href="https://www.pursuitmuaythai.com/privacy-policy">Privacy Policy</a>.</p>
     </div>
   </section>

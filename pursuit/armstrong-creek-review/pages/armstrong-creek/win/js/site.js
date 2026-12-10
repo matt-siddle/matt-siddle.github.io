@@ -117,7 +117,8 @@
 
   /* ── Thank-you pages: the completion event (the script tag carries data-complete-event) ── */
   var me = document.currentScript;
-  if (me && me.getAttribute('data-complete-event')) {
+  // Only after a form submit, which always adds ?club= (9 Dec 2026): an email link back to this page is not a new lead
+  if (me && me.getAttribute('data-complete-event') && param(window.location.href, 'club')) {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: me.getAttribute('data-complete-event'), club: param(window.location.href, 'club'), form_key: me.getAttribute('data-form-key') });
   }
@@ -138,6 +139,11 @@
     var f = form.elements[k]; var v = param(landing, k) || param(window.location.href, k);
     if (f && v) f.value = v;
   });
+  // A share link carries only ?ref= (the confirmation email keeps it short, 9 Dec 2026): tag it as a referral here
+  if (param(window.location.href, 'ref') && form.elements.utm_source && !form.elements.utm_source.value) {
+    var shareTags = { utm_source: 'share', utm_medium: 'referral', utm_campaign: (form.elements.campaign && form.elements.campaign.value) || null };
+    Object.keys(shareTags).forEach(function (k) { if (form.elements[k] && shareTags[k]) form.elements[k].value = shareTags[k]; });
+  }
 
   // "Claim a voucher for my child" style buttons preselect the "Who is this for?" answer
   document.querySelectorAll('[data-for]').forEach(function (b) {
@@ -185,7 +191,8 @@
       landing_url: landing, page_url: window.location.href,
       fbclid: fbclid, fbc: fbc, fbp: cookie('_fbp'),
       gclid: param(landing, 'gclid') || cookie('ct_gclid') || param(landing, 'wbraid') || cookie('ct_wbraid') || param(landing, 'gbraid') || cookie('ct_gbraid'),
-      utm_source: param(landing, 'utm_source'), utm_medium: param(landing, 'utm_medium'), utm_campaign: param(landing, 'utm_campaign'),
+      // the hidden fields first: they hold the landing URL's tags, or the share tags set above for a ?ref= link
+      utm_source: val('utm_source') || param(landing, 'utm_source'), utm_medium: val('utm_medium') || param(landing, 'utm_medium'), utm_campaign: val('utm_campaign') || param(landing, 'utm_campaign'),
       utm_content: param(landing, 'utm_content'), utm_term: param(landing, 'utm_term'),
       user_agent: navigator.userAgent, event_id: eventId, tag_captured: !!tagId,
       website: val('website')
