@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Website proposal | Graft Advisory for Pursuit</title>
+<link rel="icon" href="../club-launch-engine/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../club-launch-engine/assets/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Fraunces';src:url('../club-launch-engine/assets/fonts/fraunces-normal-0.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../club-launch-engine/assets/fonts/inter-normal-1.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --cream:#FBF3E4;--cream-2:#F6E7D0;--ink:#2B2118;--ink-soft:#55483C;
+  --flamingo:#FF6F91;--flamingo-deep:#D94A6F;
+  --peach:#FFB86B;--peach-tint:#FFE3C2;
+  --sunset:linear-gradient(100deg,var(--flamingo) 0%,var(--peach) 100%);
+  --card:#FFFCF6;--line:#EAD9BF;--hair:#F3E7D3;
+  --r-lg:24px;--r-md:16px;
+  --head:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-variation-settings:'SOFT' 80,'opsz' 120;font-weight:620;line-height:1.1;letter-spacing:-.01em}
+em{font-style:normal}
+ul,ol{list-style:none}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.wordmark{line-height:1}
+.wordmark strong{font-family:var(--head);font-variation-settings:'SOFT' 100,'opsz' 144;font-weight:680;font-size:28px;letter-spacing:.01em;display:block}
+.wordmark span{display:block;font-size:10.5px;font-weight:650;letter-spacing:.42em;margin-top:3px;color:var(--flamingo-deep)}
+.top .meta{text-align:right;font-size:13.5px;line-height:1.45;color:var(--ink-soft)}
+.top .meta b{color:var(--ink);font-weight:650}
+
+/* hero */
+.hero{padding:36px 0 6px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--flamingo-deep);margin-bottom:8px}
+.eyebrow::before{content:'';width:26px;height:3px;border-radius:2px;background:var(--sunset);flex:none}
+h1{font-size:clamp(46px,7vw,84px);font-variation-settings:'SOFT' 90,'opsz' 144;line-height:1.02}
+h1 em{background:linear-gradient(100deg,#D94A6F,#E08A2E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.points{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:7px;max-width:760px}
+.points li{position:relative;padding-left:22px;font-size:17px;line-height:1.42;color:var(--ink-soft);min-width:0}
+.points li::before{content:'';position:absolute;left:0;top:.48em;width:10px;height:10px;border-radius:50%;background:var(--sunset)}
+.points li b{color:var(--ink);font-weight:620}
+
+/* one section pattern: eyebrow + heading (+ side note), then cards */
+section{padding:34px 0 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:16px}
+.sec-head > div{min-width:0}
+h2{font-size:31px}
+.sec-head .side{font-size:14px;color:var(--ink-soft);max-width:400px;text-align:right;line-height:1.42}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:18px 20px}
+.card h3{font-size:20px}
+.card p{font-size:14px;line-height:1.45;color:var(--ink-soft)}
+
+
+/* grids used by every section: cards under an eyebrow and heading */
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card small.k{display:block;font-size:10.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--flamingo-deep);margin-bottom:5px}
+.card h3{margin-bottom:6px}
+.card p{font-size:14.5px}
+.card p + p{margin-top:8px}
+.card.big{padding:22px 24px}
+.card.big h3{font-size:23px}
+.dots{margin-top:8px}
+.dots li{position:relative;padding:4px 0 4px 18px;font-size:14px;line-height:1.4;color:var(--ink-soft)}
+.dots li::before{content:'';position:absolute;left:0;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--sunset)}
+.dots li b{color:var(--ink);font-weight:620}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{font-size:10.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--flamingo-deep);text-align:left;padding:0 10px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:9px 10px 9px 0;border-bottom:1px solid var(--hair);vertical-align:top;color:var(--ink-soft)}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink);font-weight:640}
+td.n,th.n{text-align:right;padding-right:0;white-space:nowrap}
+td.n{font-family:var(--head);font-size:19px;font-weight:640;color:var(--ink);line-height:1.15}
+tr.tot td{border-top:2px solid var(--line);color:var(--ink);font-weight:620}
+.price{font-family:var(--head);font-variation-settings:'SOFT' 100,'opsz' 144;font-weight:660;font-size:46px;line-height:1;margin:2px 0 4px;background:linear-gradient(100deg,#D94A6F,#E08A2E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price small{font-family:var(--body);font-weight:600;font-size:15px;margin-left:8px;color:var(--ink-soft);-webkit-text-fill-color:var(--ink-soft)}
+.tablewrap{overflow-x:auto}
+.note{font-size:13px;line-height:1.45;color:var(--ink-soft);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.note b{color:var(--ink);font-weight:620}
+.subh{font-size:17px;color:var(--ink-soft);margin-top:6px;font-weight:500}
+.pull{padding:26px 28px}
+.card p.pullq{font-family:var(--head);font-variation-settings:'SOFT' 80,'opsz' 120;font-weight:620;font-size:30px;line-height:1.18;color:#fff !important;max-width:920px;margin:4px 0 14px}
+.card p.pullq em{font-style:normal;background:linear-gradient(100deg,var(--flamingo),var(--peach));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pullg{gap:8px 28px}
+.pullg p{margin:0 !important}
+@media screen and (max-width:900px){.card p.pullq{font-size:23px}}
+.card.dark{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.card.dark p{color:#E9DCC8}
+.card.dark .dots li{color:#E9DCC8}
+.card.dark .dots li b{color:#fff}
+.card.dark small.k{color:var(--peach)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0 34px;margin-top:28px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-soft)}
+@media screen and (max-width:900px){
+  .g3,.g2{grid-template-columns:minmax(0,1fr)}
+  .sec-head{display:block}
+  .sec-head .side{text-align:left;margin-top:6px;max-width:none}
+  .top .meta{font-size:12px}
+}
+@media print{
+  @page{size:A4;margin:8mm}
+  html{zoom:.62}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h1 em,.price{background:none;color:var(--flamingo-deep)}
+  .card p.pullq em{background:none;color:var(--peach)}
+  section{padding:22px 0 0}
+  section:nth-of-type(3),section:nth-of-type(6){break-before:page;padding-top:0}
+  .sec-head{break-after:avoid}
+  .card{break-inside:avoid}
+}
+
+.wrap{max-width:1180px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.big-n{font-family:var(--head);font-variation-settings:'SOFT' 100,'opsz' 144;font-weight:660;font-size:44px;line-height:1;margin:2px 0 8px;background:linear-gradient(100deg,#D94A6F,#E08A2E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-n small{font-family:var(--body);font-weight:600;font-size:14px;margin-left:6px;color:var(--ink-soft);-webkit-text-fill-color:var(--ink-soft)}
+.src{font-size:12px;color:#8a7b6c;margin-top:10px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shot{min-width:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.shot figcaption{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 16px;font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.shot.before figcaption{background:var(--cream-2);color:var(--ink-soft)}
+.shot.after figcaption{background:var(--ink);color:var(--peach)}
+.shot figcaption a{font-weight:600;letter-spacing:.04em;text-transform:none;font-size:12.5px;color:inherit}
+.shot img{display:block;width:100%;height:auto}
+.pair-h{font-family:var(--head);font-variation-settings:'SOFT' 80,'opsz' 120;font-weight:620;font-size:22px;margin:22px 0 10px}
+.pair-h:first-child{margin-top:0}
+.pair-h span{font-family:var(--body);font-size:14px;font-weight:500;color:var(--ink-soft);margin-left:8px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.phones .shot{border-radius:22px;border:6px solid var(--ink)}
+.phones .shot.before{border-color:#B9A78F}
+.build{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
+.pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin-top:10px}
+.pages li{padding:9px 0;border-bottom:1px solid var(--hair);font-size:14.5px;line-height:1.4;color:var(--ink-soft);min-width:0}
+.pages li b{display:block;color:var(--ink);font-weight:640;font-size:15.5px}
+.count{display:inline-block;font-family:var(--head);font-weight:660;font-size:58px;line-height:.95;margin-right:10px;background:linear-gradient(100deg,#D94A6F,#E08A2E);-webkit-background-clip:text;background-clip:text;color:transparent;vertical-align:-6px}
+.card.big h3 .sub{display:block;font-family:var(--body);font-size:14.5px;font-weight:500;color:var(--ink-soft);margin-top:6px;letter-spacing:0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.steps .card small.k{font-size:12px}
+.two-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.two-cta span{display:inline-block;padding:9px 14px;border-radius:999px;font-weight:650;font-size:13.5px}
+.two-cta .a{background:var(--sunset);color:var(--ink)}
+.two-cta .b{border:2px solid var(--ink);color:var(--ink)}
+.card.dark .two-cta .b{border-color:var(--cream);color:var(--cream)}
+.quoteline{font-size:13.5px;color:var(--ink-soft);border-left:3px solid var(--peach);padding:2px 0 2px 12px;margin-top:10px}
+.quoteline b{color:var(--ink)}
+@media screen and (max-width:900px){.g4,.ba,.build,.steps,.pages{grid-template-columns:minmax(0,1fr)}.phones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* v2: one concept with a toggle, lanes, architecture, process */
+.stat .cap{font-weight:650;color:var(--ink);font-size:15.5px;line-height:1.35;margin:0 0 8px}
+.viewer{background:var(--ink);border-radius:var(--r-lg);padding:16px;margin-top:4px}
+.vbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.vbar .url{color:#CDBFAA;font-size:13.5px;letter-spacing:.02em}
+.toggle{display:inline-flex;background:#17110B;border-radius:999px;padding:5px;gap:4px}
+.toggle button{font-family:var(--body);font-weight:700;font-size:17px;letter-spacing:.01em;border:0;border-radius:999px;padding:13px 30px;cursor:pointer;background:transparent;color:#CDBFAA;transition:background .15s,color .15s}
+.toggle button.on{background:var(--sunset);color:var(--ink);box-shadow:0 2px 14px rgba(255,111,145,.45)}
+.vport{height:76vh;min-height:520px;overflow-y:auto;border-radius:12px;background:#fff}
+.vport img{display:block;width:100%;height:auto}
+.vport img[hidden]{display:none}
+.vhint{color:#CDBFAA;font-size:13px;margin-top:10px;text-align:center}
+.switch{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--card);border:2px solid var(--ink);border-radius:var(--r-lg);padding:18px 20px;margin-bottom:12px;position:sticky;top:10px;z-index:5;box-shadow:0 10px 30px rgba(43,33,24,.16)}
+.sw-label{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--flamingo-deep);margin:0 0 8px 6px}
+.toggle.big{background:var(--ink);padding:6px;gap:6px}
+.toggle.big button{font-size:22px;font-weight:800;padding:17px 44px;color:#E9DCC8;min-width:230px}
+.toggle.big button.on{background:var(--sunset);color:var(--ink)}
+.toggle.dev{background:var(--cream-2)}
+.toggle.dev button{font-size:15px;padding:11px 22px;color:var(--ink-soft)}
+.toggle.dev button.on{background:var(--ink);color:var(--cream);box-shadow:none}
+.toggle button.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,111,145,0)}50%{box-shadow:0 0 0 7px rgba(255,111,145,.55)}}
+@media (prefers-reduced-motion:reduce){.toggle button.pulse{animation:none;outline:3px solid var(--flamingo)}}
+.vbar{justify-content:flex-start}
+.dots3{display:inline-flex;gap:6px}.dots3 i{width:11px;height:11px;border-radius:50%;background:#55483C;display:block}
+.vbar .state{margin-left:auto;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--peach)}
+.vport.mobile{width:390px;max-width:100%;margin:0 auto;border-radius:26px;border:8px solid #000}
+.chip.ghost{background:transparent;border-style:dashed;border-color:#C9B79C}
+.chip.ghost b{color:var(--ink-soft)}
+.lanes{margin-top:6px}
+.lane{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;padding:16px 0;border-top:1px solid var(--hair);align-items:start}
+.lane:first-child{border-top:0;padding-top:6px}
+.lane h4{font-family:var(--head);font-variation-settings:'SOFT' 80,'opsz' 120;font-weight:620;font-size:20px;line-height:1.15;margin:3px 0 5px}
+.lane p{font-size:14px;line-height:1.45;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:14px;line-height:1.3;color:var(--ink-soft);min-width:0}
+.chip b{display:block;color:var(--ink);font-weight:650;font-size:15px}
+.chip.wide{flex:1 1 100%}
+.arch{margin-top:6px}
+.arch .row{display:grid;gap:12px}
+.arch .r1{grid-template-columns:minmax(0,1fr)}
+.arch .r3{grid-template-columns:repeat(4,minmax(0,1fr))}
+.node{border-radius:14px;padding:14px 16px;min-width:0;border:1px solid var(--line);background:var(--cream)}
+.node small{display:block;font-size:10.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--flamingo-deep);margin-bottom:4px}
+.node b{display:block;font-family:var(--head);font-variation-settings:'SOFT' 80,'opsz' 120;font-weight:620;font-size:19px;line-height:1.15}
+.node p{font-size:13.5px;line-height:1.4;color:var(--ink-soft);margin-top:5px}
+.node.main{background:var(--card)}
+.node.main .menu{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.node.main .menu span{font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--ink-soft)}
+.node.main .menu span.hot{background:var(--sunset);border-color:transparent;color:var(--ink)}
+.node.home{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.node.home small{color:var(--peach)}.node.home p{color:#E9DCC8}
+.link{height:26px;position:relative}
+.link:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--sunset);border-radius:2px}
+.aud{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 8px}
+.aud span{font-size:11.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:3px solid var(--peach);padding-bottom:5px}
+.aud span + span{border-bottom-color:var(--flamingo)}
+.steps5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.steps5 .card .no{font-family:var(--head);font-weight:660;font-size:40px;line-height:1;background:linear-gradient(100deg,#D94A6F,#E08A2E);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:6px}
+@media screen and (max-width:900px){.lane{grid-template-columns:minmax(0,1fr);gap:10px}.arch .r3,.steps5,.aud{grid-template-columns:minmax(0,1fr)}.toggle button{padding:12px 20px;font-size:15px}.toggle.big button{font-size:18px;padding:15px 18px;min-width:0;flex:1}.toggle.big{display:flex;width:100%}.sw-main{flex:1 1 100%}.switch{position:static}.vport{height:70vh}}
+@media print{.switch{display:none}.vport{height:auto;overflow:visible}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="wordmark" aria-label="Graft Advisory"><strong>GRAFT</strong><span>ADVISORY</span></div>
+    <div class="meta"><b>Website proposal for Pursuit Muay Thai</b><br>Prepared for Adam Bailey by Matt Siddle &middot; 15th December 2026 &middot; Draft for discussion</div>
+  </div>
+
+  <div class="hero">
+    <p class="eyebrow">One-off project</p>
+    <h1>A website that <em>looks like Pursuit</em></h1>
+    <ul class="points">
+      <li><b>The whole Pursuit site, rebuilt on one design:</b> the home page, every club page, the free 7-day pass and the pages people search for.</li>
+      <li><b>A new Performance Centre site,</b> custom built, with room for Muay Thai, Jiu-Jitsu, Hyrox, the gym and franchising.</li>
+      <li>Set up so <b>Google and the AI assistants</b> know exactly who Pursuit is, what each club does and where it is.</li>
+      <li><b>$10,000 + GST,</b> built in 2-3 weeks, ready for the new year.</li>
+    </ul>
+  </div>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">00 Why now</p>
+        <h2>Built for one club. Pursuit is now a group.</h2>
+        <p class="subh">The existing site was built when Pursuit was one club. We're a much bigger group now, and still using it.</p>
+      </div>
+    </div>
+    <div class="g3">
+      <div class="card stat"><small class="k">Google search &middot; unpaid</small><div class="big-n">29%</div><p class="cap">of our search clicks come from people who weren't already searching for Pursuit by name.</p><p>679 of 2,315 clicks in the last 90 days. The other 71% typed "Pursuit". The site is found by people who know us, and rarely by people who don't yet.</p></div>
+      <div class="card stat"><small class="k">AI assistants</small><div class="big-n">1<small>of 4</small></div><p class="cap">AI assistants names Pursuit when asked for the best Muay Thai gym in Perth.</p><p>ChatGPT, Gemini and Perplexity leave Pursuit out. None of the four names Pursuit for Jiu-Jitsu or kickboxing in Perth, or for Muay Thai in Victoria.</p></div>
+      <div class="card stat"><small class="k">What Google is told</small><div class="big-n">22<small>of 24</small></div><p class="cap">pages tell Google nothing about what they are.</p><p>No club, address, hours or classes in a form a search engine or an AI assistant can read.</p></div>
+    </div>
+    <p class="src">Search Console, 15th September to 13th December 2026, counting the clicks where Google reports the search term. AI answers and page checks read on 15th December 2026.</p>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">01 The concept</p>
+        <h2>Armstrong Creek: current against new</h2>
+      </div>
+      <p class="side">One page, built as the concept. Every other page on the site is designed and built to this standard once the project goes ahead.</p>
+    </div>
+    <div class="switch">
+      <div class="sw-main">
+        <span class="sw-label">Switch the view</span>
+        <div class="toggle big" role="tablist" aria-label="Current site or new design"><button class="on" data-v="current" role="tab">Current site</button><button data-v="new" role="tab" class="pulse">New design</button></div>
+      </div>
+      <div class="sw-dev">
+        <span class="sw-label">Screen</span>
+        <div class="toggle dev" role="tablist" aria-label="Desktop or mobile"><button class="on" data-d="desktop" role="tab">Desktop</button><button data-d="mobile" role="tab">Mobile</button></div>
+      </div>
+    </div>
+    <div class="viewer">
+      <div class="vbar"><span class="dots3"><i></i><i></i><i></i></span><span class="url">pursuitmuaythai.com/armstrong-creek-vic</span><span class="state" id="vstate">Current site &middot; desktop</span></div>
+      <div class="vport" id="vport">
+        <img data-v="current" data-d="desktop" src="img/ac-current.jpg" alt="The Armstrong Creek club page today, on desktop">
+        <img data-v="new" data-d="desktop" src="img/ac-new.jpg" alt="The new Armstrong Creek club page, on desktop" hidden loading="lazy">
+        <img data-v="current" data-d="mobile" src="img/ac-current-mobile.jpg" alt="The Armstrong Creek club page today, on a phone" hidden loading="lazy">
+        <img data-v="new" data-d="mobile" src="img/ac-new-mobile.jpg" alt="The new Armstrong Creek club page, on a phone" hidden loading="lazy">
+      </div>
+      <p class="vhint">Scroll inside the frame to see the whole page.</p>
+    </div>
+    <div class="g3" style="margin-top:12px">
+      <div class="card"><small class="k">The look</small><h3>The Pursuit of 2026</h3><p>The brand as it appears in the clubs, the ads and the launch pages: the colours, the type, real members and coaches, video.</p></div>
+      <div class="card"><small class="k">The content</small><h3>Everything a newcomer asks</h3><p>The classes, kids classes, a look inside, the timetable, what members say, where to find the club and how to start.</p></div>
+      <div class="card"><small class="k">New sections</small><h3>How Pursuit is different</h3><p>Our own grading system, classes for kids from age 4, a champion pedigree since 2010, and a simple Pursuit against a typical Muay Thai gym comparison.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">02 What gets built</p>
+        <h2>Two sites, one look</h2>
+      </div>
+    </div>
+    <div class="card big">
+      <small class="k">pursuitmuaythai.com &middot; rebuilt, and it stays on Wix</small>
+      <h3><span class="count">22</span>pages designed, written and built</h3>
+      <div class="lanes"><div class="lane"><div><small class="k">The front door</small><h4>Home and Find a Club</h4><p>Send someone to their club in one tap, and show a newcomer what Pursuit is.</p></div><div class="chips"><div class="chip"><b>Home</b>Rebuilt from the top</div><div class="chip"><b>Find a club</b>Every club, by state</div></div></div><div class="lane"><div><small class="k">Every club</small><h4>9 club pages on one design, and the next one</h4><p>The page that turns a local search into a free pass. One template, so Chisholm and every club after it is added, not rebuilt.</p></div><div class="chips"><div class="chip"><b>Bibra Lake</b></div><div class="chip"><b>O'Connor</b></div><div class="chip"><b>Southern River</b></div><div class="chip"><b>Morley</b></div><div class="chip"><b>Baldivis</b></div><div class="chip"><b>Mandurah</b></div><div class="chip"><b>Wanneroo</b></div><div class="chip"><b>Lilydale</b></div><div class="chip"><b>Armstrong Creek</b></div><div class="chip ghost"><b>Chisholm</b>Next club</div></div></div><div class="lane"><div><small class="k">Getting started</small><h4>The path to a first class</h4><p>Fewer steps between wanting to try it and being booked in.</p></div><div class="chips"><div class="chip"><b>Free 7-day pass</b>Rebuilt around the form</div><div class="chip"><b>Timetables</b>Class times on the page, not only in a PDF</div></div></div><div class="lane"><div><small class="k">Why Pursuit</small><h4>What makes Pursuit different</h4><p>The things other Muay Thai gyms cannot say, given their own pages and sections.</p></div><div class="chips"><div class="chip"><b>The grading system</b>Khans, in plain words</div><div class="chip"><b>Adult classes</b>Foundations and All Levels</div><div class="chip"><b>Kids classes</b>Mini and Junior Muay Thai</div><div class="chip"><b>Pursuit against a typical gym</b>A simple comparison</div><div class="chip"><b>About Pursuit</b>Since 2010</div></div></div><div class="lane"><div><small class="k">Search and AI</small><h4>Pages for the searches we miss</h4><p>City and state pages for people who search wider than one suburb, and answers the AI assistants can quote.</p></div><div class="chips"><div class="chip"><b>Muay Thai Perth</b>Every WA club on one page</div><div class="chip"><b>Muay Thai Victoria</b>Lilydale, Armstrong Creek, Melbourne and Geelong</div><div class="chip ghost"><b>Muay Thai New South Wales</b>Ready for Chisholm</div><div class="chip"><b>Questions</b>What people ask, answered</div></div></div></div>
+      <p class="note">Member support, terms, privacy and the thank-you pages keep their words and take the new look. Every address that works today keeps working.</p>
+    </div>
+    <div class="card big dark" style="margin-top:12px">
+      <small class="k">Pursuit Performance Centre &middot; a new site, custom built</small>
+      <h3><span class="count">5</span>pages, built outside Wix<span class="sub" style="color:#E9DCC8">A site of its own for the centre: Muay Thai, Jiu-Jitsu, Hyrox, the gym and franchising, linked from the main site's menu. Section 04 has the structure.</span></h3>
+      <div class="two-cta"><span class="a">Claim My Free 7-Day Pass</span><span class="b">Enquire About Franchising</span></div>
+      <p class="note" style="border-top-color:#55483C;color:#E9DCC8"><b style="color:#fff">One thing needed from Pursuit:</b> the domain for the Performance Centre site, bought and held by Adam.</p>
+    </div>
+    <div class="g3" style="margin-top:12px">
+      <div class="card"><small class="k">Included &middot; both sites</small><h3>Search and AI set-up</h3><p>Every page tells Google and the AI assistants what it is: the club, its address, hours, classes and answers. Section 03.</p></div>
+      <div class="card"><small class="k">Included &middot; both sites</small><h3>Leads carried across</h3><p>Built on the preferred system, so every channel and source is tracked correctly from marketing and the website through to the CRM.</p></div>
+      <div class="card"><small class="k">Included &middot; both sites</small><h3>Mobile first</h3><p>Every page is designed for a phone before a desktop, using real Pursuit photos and footage.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">03 Search and AI answers</p>
+        <h2>Set up properly, for the first time</h2>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="card big">
+        <small class="k">What this project does</small>
+        <h3>Tells Google and the AI assistants who Pursuit is</h3>
+        <ul class="dots">
+          <li><b>Every club, readable.</b> Name, address, hours, classes, the free pass and its questions, set out on its own page so a search engine or an assistant can quote it.</li>
+          <li><b>Each Google Business Profile points at its club.</b> 6 of 8 point at the home page today.</li>
+          <li><b>A page for the searches that have none.</b> Jiu-Jitsu in Perth (880 searches a month), Muay Thai Perth (1,120), kids martial arts (1,600), Melbourne and Geelong (1,190), Muay Thai grading (380).</li>
+          <li><b>Measured before and after.</b> Today's search and AI results are on file. The same checks are run again 90 days after launch.</li>
+        </ul>
+      </div>
+      <div class="card big">
+        <small class="k">What it is, and what it is not</small>
+        <h3>The foundation, not the full programme</h3>
+        <p>As we rebuild every page, we set each one up to tell Google and the AI assistants exactly who we are, what we do and where the clubs are. Today the site does almost none of that.</p>
+        <p>It is not everything that can be done for search and AI. A full strategy is a later piece of work, and it is far easier once the site is right.</p>
+        <p class="note"><b>Where Pursuit stands today:</b> the strongest Muay Thai site in Perth by estimated search traffic, at or near the top for its own suburbs, and close to invisible for everything broader.</p>
+      </div>
+    </div>
+    <p class="src">Search volumes: Google Ads, Australia, monthly, read 15th December 2026. Each figure is the family of terms a page would answer.</p>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">04 The Performance Centre</p>
+        <h2>Its own site, built to grow into a franchise</h2>
+      </div>
+    </div>
+    <div class="card big">
+      <small class="k">How the site fits together</small>
+      <div class="arch">
+        <div class="row r1"><div class="node main"><small>pursuitmuaythai.com &middot; the menu</small><div class="menu"><span>Clubs</span><span>Classes</span><span>Kids</span><span>Timetables</span><span>Grading</span><span>About</span><span class="hot">Performance Centre &rarr;</span></div><p>The Morley club page stays on the main site and says it is a Pursuit Performance Centre. The menu link opens the centre's own site.</p></div></div>
+        <div class="link"></div>
+        <div class="row r1"><div class="node home"><small>The Performance Centre site &middot; its own domain</small><b>Home</b><p>Four ways to train under one roof. Every section leads to the free 7-day pass. One link in the menu and one band on the page lead to franchising.</p><div class="two-cta"><span class="a">Claim My Free 7-Day Pass</span><span class="b" style="border-color:#FBF3E4;color:#FBF3E4">Enquire About Franchising</span></div></div></div>
+        <div class="link"></div>
+        <div class="aud"><span>For locals who want to train</span><span>For people who want to own one</span></div>
+        <div class="row r3">
+          <div class="node"><small>Page 2</small><b>Train</b><p>Muay Thai, Brazilian Jiu-Jitsu, Hyrox and the gym, each with its timetable.</p></div>
+          <div class="node"><small>Page 3</small><b>Join</b><p>The free 7-day pass, the gym floor, hours and how to find it. Leads go to the CRM under Morley.</p></div>
+          <div class="node"><small>Page 4</small><b>The model</b><p>A walk through the centre and what is in it, for someone thinking about owning one.</p></div>
+          <div class="node"><small>Page 5</small><b>Franchising</b><p>Who it suits, the steps, and a short enquiry form that goes straight to you.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="g2" style="margin-top:12px">
+      <div class="card big">
+        <small class="k">Why a site of its own</small>
+        <h3>It is more than a Muay Thai club</h3>
+        <ul class="dots">
+          <li><b>It can be sold as what it is.</b> Jiu-Jitsu, Hyrox and a full gym do not fit inside a Muay Thai website.</li>
+          <li><b>It is ready for franchising.</b> A brand you plan to franchise needs a home that is not one club's page.</li>
+          <li><b>Custom built, outside Wix.</b> Built the way the Armstrong Creek launch pages are: fully designed, fast, and free of the Wix template.</li>
+        </ul>
+      </div>
+      <div class="card big">
+        <small class="k">What the category and competitors are doing</small>
+        <h3>14 gym and martial arts franchise sites, read</h3>
+        <ul class="dots">
+          <li><b>10 of the 14 keep franchising on the same site as joining,</b> as one link at the end of the menu ("Own a Gym", "Franchise"). The four with a separate franchise site are all large networks.</li>
+          <li><b>The member always comes first.</b> Only one brand, with 170 or more studios, puts the franchise button in the first screen.</li>
+          <li><b>The strongest franchise pages show the model:</b> a walk through the centre, the steps to open one, and a short form.</li>
+        </ul>
+        <p class="note">Read on 15th December 2026, from F45, Anytime Fitness, Snap Fitness, UBX, Fitstop, BFT, UFC GYM and Gracie Barra to brands with 19 to 53 sites.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">05 How it gets built</p>
+        <h2>Built in 2-3 weeks, ready for the new year</h2>
+      </div>
+    </div>
+    <div class="steps5">
+      <div class="card"><span class="no">1</span><h3>Content and assets</h3><p>Every word, custom block, photo and video brought together and loaded into the site, including everything Pursuit already has in its ads and launch pages that the website has never used.</p></div>
+      <div class="card"><span class="no">2</span><h3>Page templates</h3><p>The designs become the templates every page is built from: home, club, class and search pages.</p></div>
+      <div class="card"><span class="no">3</span><h3>Build in Wix</h3><p>The new modules, assets and pages come together in Wix on a staging version, beside the live site.</p></div>
+      <div class="card"><span class="no">4</span><h3>Technical set-up</h3><p>Site architecture, structure and sitemap. Every address set up correctly, and every old address redirected to its new page.</p></div>
+      <div class="card"><span class="no">5</span><h3>Go-live</h3><p>Tracking, forms and every page checked on mobile and desktop, then the new site is switched on.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">06 Investment</p>
+        <h2>One fee, everything included</h2>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="card big">
+        <div class="tablewrap"><table>
+          <tr><td><b>The Pursuit website:</b> 22 pages designed, written and built in Wix</td><td class="n" style="font-size:14.5px;font-family:var(--body)">Included</td></tr>
+          <tr><td><b>The Performance Centre site:</b> 5 pages, custom built</td><td class="n" style="font-size:14.5px;font-family:var(--body)">Included</td></tr>
+          <tr><td><b>Search and AI set-up</b> on every page</td><td class="n" style="font-size:14.5px;font-family:var(--body)">Included</td></tr>
+          <tr><td><b>Leads and tracking</b> from the website through to the CRM</td><td class="n" style="font-size:14.5px;font-family:var(--body)">Included</td></tr>
+          <tr><td><b>Before and after measurement,</b> re-run 90 days after launch</td><td class="n" style="font-size:14.5px;font-family:var(--body)">Included</td></tr>
+          <tr class="tot"><td>One-off project fee<br><span style="font-weight:400;color:var(--ink-soft);font-size:13.5px">$11,000 including GST</span></td><td class="n">$10,000 + GST</td></tr>
+        </table></div>
+        <p class="note">Split across two invoices, in whichever months you prefer.</p>
+      </div>
+      <div class="card big">
+        <small class="k">Good to know</small>
+        <ul class="dots">
+          <li><b>No new platform costs.</b> The main site stays on its current Wix plan, which already covers everything in this build.</li>
+          <li><b>The Performance Centre's domain</b> is bought and held by Pursuit.</li>
+          <li><b>New clubs are covered by the design.</b> Chisholm and the clubs after it get their page from the same template.</li>
+          <li><b>Trainer and fight team pages</b> need photos and bios from each club, so they follow as a second stage.</li>
+          <li><b>Not in this project:</b> an ongoing search and AI programme (section 03).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <span>Graft Advisory &middot; graftadvisory.com</span>
+    <span>Website proposal for Pursuit Muay Thai &middot; Draft, 15th December 2026</span>
+  </footer>
+
+</div>
+<script>
+var view={v:'current',d:'desktop'};
+function show(){
+  document.querySelectorAll('#vport img').forEach(function(im){im.hidden=!(im.dataset.v===view.v&&im.dataset.d===view.d)});
+  document.querySelectorAll('.toggle.big button').forEach(function(x){x.classList.toggle('on',x.dataset.v===view.v)});
+  document.querySelectorAll('.toggle.dev button').forEach(function(x){x.classList.toggle('on',x.dataset.d===view.d)});
+  var p=document.getElementById('vport');p.classList.toggle('mobile',view.d==='mobile');p.scrollTop=0;
+  document.getElementById('vstate').innerHTML=(view.v==='current'?'Current site':'New design')+' &middot; '+view.d;
+}
+document.querySelectorAll('.toggle.big button').forEach(function(b){b.addEventListener('click',function(){view.v=b.dataset.v;document.querySelectorAll('.pulse').forEach(function(x){x.classList.remove('pulse')});show()})});
+document.querySelectorAll('.toggle.dev button').forEach(function(b){b.addEventListener('click',function(){view.d=b.dataset.d;show()})});
+</script>
+</body>
+</html>
