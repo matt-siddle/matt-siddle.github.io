@@ -108,6 +108,22 @@
     if (off) off.disabled = false;
   });
 
+  /* real video clips: silent loops that play only while on screen. Below the first screen nothing is fetched
+     until the clip nears the view. With reduced motion set, or no observer, the poster stands as a photo. */
+  var vids = $$('video[data-vid]');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still || !('IntersectionObserver' in window)) {
+    vids.forEach(function (v) { v.autoplay = false; try { v.pause(); } catch (err) {} });
+  } else {
+    var vo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
+      });
+    }, { threshold: 0.25, rootMargin: '200px 0px' });
+    vids.forEach(function (v) { vo.observe(v); });
+  }
+
   /* phone action bar: shown once the hero buttons have left the screen */
   var bar = $('#bar'), heroCta = $('.hero__cta');
   if (bar) {
