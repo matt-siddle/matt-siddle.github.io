@@ -791,3 +791,33 @@ h3 { font-size: clamp(23px, 5.4vw, 30px); line-height: 1.08; }
 @media (min-width: 900px) { .reviews--2.reviews--wide { max-width: none; } }
 .faq__list--wide { max-width: none; }
 
+
+/* ---------- lane L3 (23rd Dec 2026): photos on cards, a photo strip, the ladder photo, the thank-you photo ---------- */
+.card--photo { padding: 0 0 20px; gap: 8px; }
+.card--photo .card__img { width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; margin-bottom: 8px; }
+.card--photo > :not(.card__img) { margin-left: 20px; margin-right: 20px; }
+.strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.strip__img { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; min-width: 0; }
+.ladder__media { margin-top: 26px; position: relative; }
+.ladder__img { width: 100%; height: auto; }
+.ladder__media::after { content: ""; position: absolute; left: 0; right: 28%; bottom: -3px; height: 3px; background: var(--led); box-shadow: 0 0 22px rgba(58, 82, 246, .75); }
+.thanks__media { display: block; margin-top: 26px; position: relative; }     /* round 4: the photo shows on a phone too, as a 3:2 band under the words */
+.thanks__img { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: 50% 22%; }
+@media (min-width: 760px) { .strip { gap: 14px; } }
+@media (min-width: 1100px) {
+  .thanks--photo .thanks__top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 64px; align-items: end; }
+  .thanks--photo .thanks__words { min-width: 0; }
+  .thanks--photo .thanks__media { display: block; min-width: 0; position: relative; }
+  .thanks--photo .thanks__img { width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+  .thanks--photo .thanks__media::after { content: ""; position: absolute; left: 0; right: 28%; bottom: -3px; height: 3px; background: var(--led); box-shadow: 0 0 22px rgba(58, 82, 246, .75); }
+}
+@media (min-width: 1360px) { .top--home .top__photo img { object-position: 0% 50%; } }     /* the wall sign reads whole beside her from 1360px (it read "URSUIT") */
+/* Home top between 1100 and 1359px: a shorter top and a wider photo box, anchored left, so the wall sign and the member both stay whole */
+@media (min-width: 1100px) and (max-width: 1359px) {
+  .top--home { min-height: 600px; }
+  .top--home .top__photo { left: 40%; }
+  .top--home .top__photo img { object-position: 0% 50%; }
+  .top--home .top__copy { width: calc(40% - 40px); }
+  .top--home .lede { max-width: 30ch; }
+  .top--home h1 { font-size: clamp(56px, 5.6vw, 76px); }
+}
